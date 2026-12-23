@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "alberta-boundary-crosswalk: reconciling mismatched geographic boundaries with area and population weights"
+version: 0.1.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/delowarcse/alberta-boundary-crosswalk"
+url: "https://delowarcse.github.io/alberta-boundary-crosswalk/"
+abstract: >-
+  An open-source Python tool that builds crosswalks between any two sets of
+  boundaries, with area weights and population weights from small-area census
+  counts, removes and reports slivers, checks that weights add to one for
+  every unit, lists unmatched and partly covered units, and moves counts and
+  rates between geographies. It harmonizes layers to one projected CRS and
+  repairs invalid geometry, reproduces each crosswalk in PostGIS SQL for
+  comparison, and includes folium maps and a Streamlit app. It ships ten
+  Alberta crosswalks between 2021 census geographies, forward sortation areas,
+  federal electoral districts and school authorities, built only from public
+  boundaries and census counts, and measures area against population
+  weighting on published 2021 counts.
+keywords:
+  - GIS
+  - crosswalk
+  - areal interpolation
+  - dasymetric
+  - census
+  - boundaries
+  - GeoPandas
+  - PostGIS
+  - Alberta
+authors:
+  - family-names: Hossain
+    given-names: Delowar

@@ -1,0 +1,29 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please reproduce the problem with the bundled sample (`crosswalk demo`) or public boundaries if you can. Never attach confidential data; boundary files and crosswalk CSVs without your indicator values are usually enough.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you ran, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: Commands, the relevant part of your config, and the full error message or the relevant lines of the quality report.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `crosswalk --version`, plus your Python version and operating system.
+    validations:
+      required: true

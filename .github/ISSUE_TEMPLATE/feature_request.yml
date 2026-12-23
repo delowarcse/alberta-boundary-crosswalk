@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest a capability, a boundary source or a check
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: Which geographies are you trying to reconcile, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How you would like it to work. Source URLs and licences help for new boundary sources.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Who would use this (for example a ministry analyst, a municipality, a researcher, a nonprofit).

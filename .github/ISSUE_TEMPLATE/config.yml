@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://delowarcse.github.io/alberta-boundary-crosswalk/
+    about: Getting started, your own boundaries, methods, data sources and the FAQ.
+  - name: Report a security problem
+    url: https://github.com/delowarcse/alberta-boundary-crosswalk/security/advisories/new
+    about: Please report vulnerabilities privately.

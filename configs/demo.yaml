@@ -1,0 +1,60 @@
+# The bundled sample: Census Division 6 (Calgary and area), built by
+# scripts/make_sample.py. Census subdivisions and dissemination areas are
+# whole; the other layers are clipped to the division, so only the census
+# subdivisions and dissemination areas have published counts here.
+crs: EPSG:3400
+data_dir: ../data/sample
+output_dir: ../outputs/demo
+
+geographies:
+  da:
+    path: division6.gpkg
+    layer: da
+    id: DAUID
+    label: Dissemination areas (2021)
+  csd:
+    path: division6.gpkg
+    layer: csd
+    id: CSDUID
+    name: CSDNAME
+    label: Census subdivisions (2021)
+  fsa:
+    path: division6.gpkg
+    layer: fsa
+    id: CFSAUID
+    label: Forward sortation areas (2021, clipped)
+  fed:
+    path: division6.gpkg
+    layer: fed
+    id: FEDUID
+    name: FEDENAME
+    label: Federal electoral districts (2013 order, clipped)
+  school_public:
+    path: division6.gpkg
+    layer: school_public
+    id: Code
+    name: Name
+    label: Public school authorities (clipped)
+  school_separate:
+    path: division6.gpkg
+    layer: school_separate
+    id: Code
+    name: Name
+    label: Separate school authorities (clipped)
+
+population:
+  geography: da
+  table: census_da.csv
+  column: population
+
+truth:
+  da: {table: census_da.csv}
+  csd: {table: census_csd.csv}
+
+pairs:
+  - {source: csd, target: fsa}
+  - {source: fsa, target: csd}
+  - {source: csd, target: school_public}
+  - {source: fsa, target: school_public}
+  - {source: da, target: csd}
+  - {source: csd, target: fed}

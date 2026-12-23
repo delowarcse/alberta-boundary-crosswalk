@@ -1,0 +1,70 @@
+# Province-wide crosswalks from the public sources `crosswalk fetch` downloads.
+# Paths are relative to this file.
+crs: EPSG:3400            # NAD83 / Alberta 10-TM (Forest), metres
+data_dir: ../data/raw
+output_dir: ../outputs/alberta
+
+geographies:
+  da:
+    path: da.geojson
+    id: DAUID
+    label: Dissemination areas (2021)
+  csd:
+    path: csd.geojson
+    id: CSDUID
+    name: CSDNAME
+    label: Census subdivisions (2021)
+  cd:
+    path: cd.geojson
+    id: CDUID
+    name: CDNAME
+    label: Census divisions (2021)
+  fsa:
+    path: fsa.geojson
+    id: CFSAUID
+    label: Forward sortation areas (2021)
+  fed:
+    path: fed.geojson
+    id: FEDUID
+    name: FEDENAME
+    label: Federal electoral districts (2013 Representation Order)
+  school_public:
+    path: school_public.geojson
+    id: Code
+    name: Name
+    label: Public school authorities
+  school_separate:
+    path: school_separate.geojson
+    id: Code
+    name: Name
+    label: Separate school authorities
+
+# People are assumed to be spread evenly within each dissemination area.
+population:
+  geography: da
+  table: census_da.csv
+  table_id: id
+  column: population
+
+# Published 2021 counts, used only to score interpolation.
+truth:
+  da: {table: census_da.csv}
+  csd: {table: census_csd.csv}
+  cd: {table: census_cd.csv}
+  fsa: {table: census_fsa.csv}
+
+pairs:
+  - {source: csd, target: fsa}
+  - {source: fsa, target: csd}
+  - {source: cd, target: fsa}
+  - {source: fsa, target: cd}
+  - {source: da, target: fsa}
+  - {source: csd, target: school_public}
+  - {source: csd, target: school_separate}
+  - {source: fsa, target: school_public}
+  - {source: da, target: school_public}
+  - {source: csd, target: fed}
+
+options:
+  sliver_share: 0.001
+  min_coverage: 0.99

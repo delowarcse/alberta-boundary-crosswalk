@@ -92,6 +92,19 @@ def test_unit_with_nobody_falls_back_to_area(layers):
     np.testing.assert_allclose(b.population_weight, b.area_weight)
 
 
+def test_crumbs_of_people_count_as_nobody():
+    # Clipping along a shared edge leaves floating-point crumbs of people in
+    # a unit nobody lives in. Without a floor its population weights would be
+    # the ratio of two crumbs; with it, the unit falls back to area weights.
+    s, _ = harmonize(layer([{"id": "R", "geometry": rect(0, 10)}]), "id")
+    t, _ = harmonize(layer([{"id": "X", "geometry": rect(0, 4)}, {"id": "Y", "geometry": rect(4, 10)}]), "id")
+    sa, _ = harmonize(layer([{"id": "s", "geometry": rect(0, 10)}]), "id")
+    tab = build_crosswalk(s, t, load_population(sa, pd.Series({"s": 1e-9}))).table
+    assert (tab.population == 0).all()
+    assert (tab.weight_basis == "area (no population)").all()
+    np.testing.assert_allclose(tab.population_weight, tab.area_weight)
+
+
 def test_partly_covered_source_is_rescaled_and_reported():
     s, _ = harmonize(layer([{"id": "A", "geometry": rect(0, 10)}]), "id")
     t, _ = harmonize(layer([{"id": "X", "geometry": rect(0, 6)}]), "id")

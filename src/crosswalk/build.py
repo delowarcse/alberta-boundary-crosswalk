@@ -14,6 +14,12 @@ import numpy as np
 import pandas as pd
 import shapely
 
+# Below this many people a piece counts as empty. Clipping a small area along
+# a shared edge leaves floating-point crumbs of about 1e-10 people; without
+# this floor a unit with nobody in it (a reserve with no published count)
+# would split by the ratio of those crumbs instead of falling back to area.
+MIN_PEOPLE = 1e-6
+
 COLUMNS = [
     "source_id",
     "source_name",
@@ -79,7 +85,9 @@ def allocate_population(pieces: np.ndarray, small_areas: gpd.GeoDataFrame) -> np
     cut = ~inside & ~edge_only
     overlap[cut] = shapely.area(shapely.intersection(pieces[p_idx[cut]], geoms[a_idx[cut]]))
     people = np.nan_to_num(small_areas["population"].to_numpy(dtype=float))[a_idx]
-    return np.bincount(p_idx, weights=people * overlap / area, minlength=len(pieces))
+    alloc = np.bincount(p_idx, weights=people * overlap / area, minlength=len(pieces))
+    alloc[alloc < MIN_PEOPLE] = 0.0
+    return alloc
 
 
 def _shares(values: pd.Series, groups: pd.Series) -> pd.Series:

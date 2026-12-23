@@ -69,7 +69,7 @@ BOUNDARIES: dict[str, BoundarySource] = {
         ),
         BoundarySource(
             key="csd",
-            label="Census subdivisions (municipalities, reserves, Metis Settlements)",
+            label="Census subdivisions (municipalities and First Nation reserves)",
             publisher="Statistics Canada",
             service=STATCAN_CBF,
             layer=9,

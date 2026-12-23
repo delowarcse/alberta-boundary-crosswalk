@@ -12,7 +12,7 @@ import geopandas as gpd
 import numpy as np
 import pandas as pd
 
-from .build import COLUMNS
+from .build import COLUMNS, MIN_PEOPLE
 
 DEFAULT_DSN = "postgresql+psycopg://crosswalk:crosswalk@localhost:5432/crosswalk"
 
@@ -35,7 +35,7 @@ kept AS (
     SELECT * FROM measured
     WHERE NOT (area_m2 / source_area < %(sliver)s AND area_m2 / target_area < %(sliver)s)
 ),
-peopled AS (
+allocated AS (
     SELECT k.source_id, k.target_id, k.area_m2,
            COALESCE(SUM(COALESCE(p.population, 0)
                         * ST_Area(ST_Intersection(k.geom, p.geometry))
@@ -43,6 +43,12 @@ peopled AS (
     FROM kept k
     LEFT JOIN cw_population p ON ST_Intersects(k.geom, p.geometry)
     GROUP BY k.source_id, k.target_id, k.area_m2
+),
+peopled AS (
+    -- Same floor as GeoPandas: edge crumbs of a fraction of a person are zero.
+    SELECT source_id, target_id, area_m2,
+           CASE WHEN population < %(min_people)s THEN 0 ELSE population END AS population
+    FROM allocated
 ),
 weighted AS (
     SELECT source_id, target_id, area_m2, population,
@@ -90,7 +96,7 @@ def load_layers(
 
 def build_sql(eng, sliver_share: float = 0.001) -> pd.DataFrame:
     with eng.connect() as conn:
-        raw = conn.exec_driver_sql(CROSSWALK_SQL, {"sliver": sliver_share})
+        raw = conn.exec_driver_sql(CROSSWALK_SQL, {"sliver": sliver_share, "min_people": MIN_PEOPLE})
         df = pd.DataFrame(raw.fetchall(), columns=list(raw.keys()))
     for c in (
         "area_m2",

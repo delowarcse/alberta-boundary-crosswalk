@@ -1,0 +1,1496 @@
+{
+  "summary": {
+    "source": "csd",
+    "target": "school_separate",
+    "rows": 232,
+    "source_units": 423,
+    "target_units": 17,
+    "source_units_nested": 200,
+    "source_units_split": 13,
+    "population_total": 3775674.8,
+    "status": "warn"
+  },
+  "checks": [
+    {
+      "check": "area_weight_sum",
+      "status": "pass",
+      "detail": "Area weights add to 1 for every source unit: largest gap 1.11e-16",
+      "units": 213,
+      "failing": {}
+    },
+    {
+      "check": "population_weight_sum",
+      "status": "pass",
+      "detail": "Population weights add to 1 for every source unit: largest gap 1.11e-16",
+      "units": 213,
+      "failing": {}
+    },
+    {
+      "check": "target_area_share_sum",
+      "status": "pass",
+      "detail": "Area shares add to 1 for every target unit: largest gap 2.22e-16",
+      "units": 17,
+      "failing": {}
+    },
+    {
+      "check": "target_population_share_sum",
+      "status": "pass",
+      "detail": "Population shares add to 1 for every target unit: largest gap 1.11e-16",
+      "units": 17,
+      "failing": {}
+    },
+    {
+      "check": "unmatched_source_units",
+      "status": "warn",
+      "detail": "210 of 423 source units overlap no target unit",
+      "units": [
+        {
+          "id": "4801009",
+          "name": "Foremost"
+        },
+        {
+          "id": "4802002",
+          "name": "Coutts"
+        },
+        {
+          "id": "4802004",
+          "name": "Milk River"
+        },
+        {
+          "id": "4802006",
+          "name": "Warner"
+        },
+        {
+          "id": "4802014",
+          "name": "Nobleford"
+        },
+        {
+          "id": "4802016",
+          "name": "Barons"
+        },
+        {
+          "id": "4802029",
+          "name": "Vauxhall"
+        },
+        {
+          "id": "4803001",
+          "name": "Cardston County"
+        },
+        {
+          "id": "4803002",
+          "name": "Magrath"
+        },
+        {
+          "id": "4803003",
+          "name": "Improvement District No. 4 Waterton"
+        },
+        {
+          "id": "4803004",
+          "name": "Cardston"
+        },
+        {
+          "id": "4803006",
+          "name": "Glenwood"
+        },
+        {
+          "id": "4803008",
+          "name": "Hill Spring"
+        },
+        {
+          "id": "4803016",
+          "name": "Cowley"
+        },
+        {
+          "id": "4803018",
+          "name": "Willow Creek No. 26"
+        },
+        {
+          "id": "4803019",
+          "name": "Fort Macleod"
+        },
+        {
+          "id": "4803022",
+          "name": "Claresholm"
+        },
+        {
+          "id": "4803024",
+          "name": "Stavely"
+        },
+        {
+          "id": "4803026",
+          "name": "Nanton"
+        },
+        {
+          "id": "4803802",
+          "name": "Blood 148"
+        },
+        {
+          "id": "4803803",
+          "name": "Blood 148A"
+        },
+        {
+          "id": "4803805",
+          "name": "Peigan Timber Limit \"B\""
+        },
+        {
+          "id": "4804001",
+          "name": "Acadia No. 34"
+        },
+        {
+          "id": "4804006",
+          "name": "Empress"
+        },
+        {
+          "id": "4804011",
+          "name": "Hanna"
+        },
+        {
+          "id": "4804019",
+          "name": "Youngstown"
+        },
+        {
+          "id": "4804020",
+          "name": "Special Area No. 4"
+        },
+        {
+          "id": "4804021",
+          "name": "Veteran"
+        },
+        {
+          "id": "4804022",
+          "name": "Consort"
+        },
+        {
+          "id": "4805002",
+          "name": "Carmangay"
+        },
+        {
+          "id": "4805004",
+          "name": "Champion"
+        },
+        {
+          "id": "4805006",
+          "name": "Vulcan"
+        },
+        {
+          "id": "4805008",
+          "name": "Lomond"
+        },
+        {
+          "id": "4805009",
+          "name": "Milo"
+        },
+        {
+          "id": "4805011",
+          "name": "Arrowwood"
+        },
+        {
+          "id": "4805034",
+          "name": "Delia"
+        },
+        {
+          "id": "4805044",
+          "name": "Acme"
+        },
+        {
+          "id": "4805046",
+          "name": "Linden"
+        },
+        {
+          "id": "4805048",
+          "name": "Three Hills"
+        },
+        {
+          "id": "4805049",
+          "name": "Trochu"
+        },
+        {
+          "id": "4806024",
+          "name": "Beiseker"
+        },
+        {
+          "id": "4806029",
+          "name": "Carstairs"
+        },
+        {
+          "id": "4806031",
+          "name": "Cremona"
+        },
+        {
+          "id": "4806803",
+          "name": "Eden Valley 216"
+        },
+        {
+          "id": "4807004",
+          "name": "Czar"
+        },
+        {
+          "id": "4807006",
+          "name": "Hughenden"
+        },
+        {
+          "id": "4807008",
+          "name": "Amisk"
+        },
+        {
+          "id": "4807012",
+          "name": "Coronation"
+        },
+        {
+          "id": "4807021",
+          "name": "Big Valley"
+        },
+        {
+          "id": "4807029",
+          "name": "Donalda"
+        },
+        {
+          "id": "4807036",
+          "name": "Forestburg"
+        },
+        {
+          "id": "4807039",
+          "name": "Daysland"
+        },
+        {
+          "id": "4807044",
+          "name": "Sedgewick"
+        },
+        {
+          "id": "4807046",
+          "name": "Lougheed"
+        },
+        {
+          "id": "4807048",
+          "name": "Hardisty"
+        },
+        {
+          "id": "4807051",
+          "name": "Chauvin"
+        },
+        {
+          "id": "4807052",
+          "name": "Edgerton"
+        },
+        {
+          "id": "4807056",
+          "name": "Irma"
+        },
+        {
+          "id": "4808002",
+          "name": "Elnora"
+        },
+        {
+          "id": "4808004",
+          "name": "Delburne"
+        },
+        {
+          "id": "4808026",
+          "name": "Bentley"
+        },
+        {
+          "id": "4808032",
+          "name": "Clive"
+        },
+        {
+          "id": "4808034",
+          "name": "Alix"
+        },
+        {
+          "id": "4808042",
+          "name": "Parkland Beach"
+        },
+        {
+          "id": "4808044",
+          "name": "Rimbey"
+        },
+        {
+          "id": "4808812",
+          "name": "Samson 137A"
+        },
+        {
+          "id": "4808813",
+          "name": "Montana 139"
+        },
+        {
+          "id": "4809005",
+          "name": "Burnstick Lake"
+        },
+        {
+          "id": "4809806",
+          "name": "O'Chiese 203"
+        },
+        {
+          "id": "4809809",
+          "name": "Sunchild 202"
+        },
+        {
+          "id": "4809810",
+          "name": "Big Horn 144A"
+        },
+        {
+          "id": "4810002",
+          "name": "Bashaw"
+        },
+        {
+          "id": "4810003",
+          "name": "Rosalind"
+        },
+        {
+          "id": "4810006",
+          "name": "Edberg"
+        },
+        {
+          "id": "4810009",
+          "name": "Bawlf"
+        },
+        {
+          "id": "4810012",
+          "name": "Bittern Lake"
+        },
+        {
+          "id": "4810014",
+          "name": "Hay Lakes"
+        },
+        {
+          "id": "4810018",
+          "name": "Tofield"
+        },
+        {
+          "id": "4810019",
+          "name": "Ryley"
+        },
+        {
+          "id": "4810021",
+          "name": "Holden"
+        },
+        {
+          "id": "4810022",
+          "name": "Viking"
+        },
+        {
+          "id": "4810031",
+          "name": "Innisfree"
+        },
+        {
+          "id": "4810034",
+          "name": "Mannville"
+        },
+        {
+          "id": "4810038",
+          "name": "Paradise Valley"
+        },
+        {
+          "id": "4810041",
+          "name": "Kitscoty"
+        },
+        {
+          "id": "4810044",
+          "name": "Marwayne"
+        },
+        {
+          "id": "4810051",
+          "name": "Myrnam"
+        },
+        {
+          "id": "4810052",
+          "name": "Two Hills"
+        },
+        {
+          "id": "4810059",
+          "name": "Andrew"
+        },
+        {
+          "id": "4810061",
+          "name": "Mundare"
+        },
+        {
+          "id": "4810064",
+          "name": "Lamont"
+        },
+        {
+          "id": "4810068",
+          "name": "Improvement District No. 13 Elk Island"
+        },
+        {
+          "id": "4810805",
+          "name": "Makaoo (Part) 120"
+        },
+        {
+          "id": "4811003",
+          "name": "Argentia Beach"
+        },
+        {
+          "id": "4811008",
+          "name": "Ma-Me-O Beach"
+        },
+        {
+          "id": "4811009",
+          "name": "Silver Beach"
+        },
+        {
+          "id": "4811011",
+          "name": "Millet"
+        },
+        {
+          "id": "4811019",
+          "name": "Calmar"
+        },
+        {
+          "id": "4811020",
+          "name": "Sundance Beach"
+        },
+        {
+          "id": "4811021",
+          "name": "Thorsby"
+        },
+        {
+          "id": "4811022",
+          "name": "Itaska Beach"
+        },
+        {
+          "id": "4811023",
+          "name": "Golden Days"
+        },
+        {
+          "id": "4811024",
+          "name": "Warburg"
+        },
+        {
+          "id": "4811026",
+          "name": "Breton"
+        },
+        {
+          "id": "4811038",
+          "name": "Seba Beach"
+        },
+        {
+          "id": "4811039",
+          "name": "Betula Beach"
+        },
+        {
+          "id": "4811064",
+          "name": "Gibbons"
+        },
+        {
+          "id": "4811065",
+          "name": "Redwater"
+        },
+        {
+          "id": "4811066",
+          "name": "Bon Accord"
+        },
+        {
+          "id": "4811801",
+          "name": "Ermineskin 138"
+        },
+        {
+          "id": "4811803",
+          "name": "Louis Bull 138B"
+        },
+        {
+          "id": "4811805",
+          "name": "Alexander 134"
+        },
+        {
+          "id": "4811806",
+          "name": "Wabamun 133A"
+        },
+        {
+          "id": "4812014",
+          "name": "St. Paul County No. 19"
+        },
+        {
+          "id": "4812016",
+          "name": "Elk Point"
+        },
+        {
+          "id": "4812018",
+          "name": "St. Paul"
+        },
+        {
+          "id": "4812020",
+          "name": "Horseshoe Bay"
+        },
+        {
+          "id": "4812802",
+          "name": "Unipouheos 121"
+        },
+        {
+          "id": "4812804",
+          "name": "Puskiakiwenin 122"
+        },
+        {
+          "id": "4812828",
+          "name": "Beaver Lake 131"
+        },
+        {
+          "id": "4812840",
+          "name": "Heart Lake 167"
+        },
+        {
+          "id": "4813001",
+          "name": "Lac Ste. Anne County"
+        },
+        {
+          "id": "4813002",
+          "name": "Mayerthorpe"
+        },
+        {
+          "id": "4813003",
+          "name": "Nakamun Park"
+        },
+        {
+          "id": "4813005",
+          "name": "Val Quentin"
+        },
+        {
+          "id": "4813006",
+          "name": "West Cove"
+        },
+        {
+          "id": "4813007",
+          "name": "Yellowstone"
+        },
+        {
+          "id": "4813008",
+          "name": "Ross Haven"
+        },
+        {
+          "id": "4813009",
+          "name": "Castle Island"
+        },
+        {
+          "id": "4813010",
+          "name": "Silver Sands"
+        },
+        {
+          "id": "4813011",
+          "name": "Sunset Point"
+        },
+        {
+          "id": "4813012",
+          "name": "Alberta Beach"
+        },
+        {
+          "id": "4813013",
+          "name": "Birch Cove"
+        },
+        {
+          "id": "4813014",
+          "name": "Onoway"
+        },
+        {
+          "id": "4813015",
+          "name": "South View"
+        },
+        {
+          "id": "4813016",
+          "name": "Sandy Beach"
+        },
+        {
+          "id": "4813017",
+          "name": "Sunrise Beach"
+        },
+        {
+          "id": "4813019",
+          "name": "Barrhead"
+        },
+        {
+          "id": "4813032",
+          "name": "Clyde"
+        },
+        {
+          "id": "4813033",
+          "name": "Larkspur"
+        },
+        {
+          "id": "4813044",
+          "name": "Athabasca County"
+        },
+        {
+          "id": "4813045",
+          "name": "Mewatha Beach"
+        },
+        {
+          "id": "4813046",
+          "name": "Boyle"
+        },
+        {
+          "id": "4813047",
+          "name": "Sunset Beach"
+        },
+        {
+          "id": "4813048",
+          "name": "Athabasca"
+        },
+        {
+          "id": "4813049",
+          "name": "Island Lake"
+        },
+        {
+          "id": "4813051",
+          "name": "Island Lake South"
+        },
+        {
+          "id": "4813053",
+          "name": "Bondiss"
+        },
+        {
+          "id": "4813055",
+          "name": "South Baptiste"
+        },
+        {
+          "id": "4813057",
+          "name": "West Baptiste"
+        },
+        {
+          "id": "4813061",
+          "name": "Whispering Hills"
+        },
+        {
+          "id": "4813811",
+          "name": "Alexis 133"
+        },
+        {
+          "id": "4813829",
+          "name": "Alexander 134B"
+        },
+        {
+          "id": "4814028",
+          "name": "Improvement District No. 25 Willmore Wilderness"
+        },
+        {
+          "id": "4815007",
+          "name": "Crowsnest Pass"
+        },
+        {
+          "id": "4815033",
+          "name": "Jasper"
+        },
+        {
+          "id": "4815035",
+          "name": "Banff"
+        },
+        {
+          "id": "4815045",
+          "name": "Ranchland No. 66"
+        },
+        {
+          "id": "4816051",
+          "name": "Improvement District No. 24 Wood Buffalo"
+        },
+        {
+          "id": "4816810",
+          "name": "Fort Mckay 174"
+        },
+        {
+          "id": "4816817",
+          "name": "Janvier 194"
+        },
+        {
+          "id": "4816821",
+          "name": "Gregoire Lake 176"
+        },
+        {
+          "id": "4816822",
+          "name": "Gregoire Lake 176A"
+        },
+        {
+          "id": "4816849",
+          "name": "Old Fort 217"
+        },
+        {
+          "id": "4816850",
+          "name": "Allison Bay 219"
+        },
+        {
+          "id": "4816852",
+          "name": "Dog Head 218"
+        },
+        {
+          "id": "4816860",
+          "name": "Thebathi 196"
+        },
+        {
+          "id": "4816861",
+          "name": "Thabacha N\u00e1re 196A"
+        },
+        {
+          "id": "4817024",
+          "name": "Swan Hills"
+        },
+        {
+          "id": "4817031",
+          "name": "Opportunity No. 17"
+        },
+        {
+          "id": "4817064",
+          "name": "Hines Creek"
+        },
+        {
+          "id": "4817093",
+          "name": "High Level"
+        },
+        {
+          "id": "4817097",
+          "name": "Rainbow Lake"
+        },
+        {
+          "id": "4817817",
+          "name": "Jean Baptiste Gambler 183"
+        },
+        {
+          "id": "4817818",
+          "name": "Wabasca 166"
+        },
+        {
+          "id": "4817819",
+          "name": "Wabasca 166A"
+        },
+        {
+          "id": "4817821",
+          "name": "Wabasca 166B"
+        },
+        {
+          "id": "4817822",
+          "name": "Wabasca 166C"
+        },
+        {
+          "id": "4817823",
+          "name": "Wabasca 166D"
+        },
+        {
+          "id": "4817824",
+          "name": "Utikoomak Lake 155"
+        },
+        {
+          "id": "4817825",
+          "name": "Clear Hills 152C"
+        },
+        {
+          "id": "4817826",
+          "name": "Kapawe'no First Nation 231"
+        },
+        {
+          "id": "4817827",
+          "name": "Utikoomak Lake 155A"
+        },
+        {
+          "id": "4817828",
+          "name": "Drift Pile River 150"
+        },
+        {
+          "id": "4817829",
+          "name": "Sucker Creek 150A"
+        },
+        {
+          "id": "4817830",
+          "name": "Kapawe'no First Nation 150D"
+        },
+        {
+          "id": "4817831",
+          "name": "Swan River 150E"
+        },
+        {
+          "id": "4817834",
+          "name": "Peerless Trout 238"
+        },
+        {
+          "id": "4817835",
+          "name": "Fox Lake 162"
+        },
+        {
+          "id": "4817836",
+          "name": "Kapawe'no First Nation 150B"
+        },
+        {
+          "id": "4817837",
+          "name": "John D'Or Prairie 215"
+        },
+        {
+          "id": "4817838",
+          "name": "Tall Cree 173"
+        },
+        {
+          "id": "4817840",
+          "name": "Tall Cree 173A"
+        },
+        {
+          "id": "4817841",
+          "name": "Beaver Ranch 163"
+        },
+        {
+          "id": "4817842",
+          "name": "Boyer 164"
+        },
+        {
+          "id": "4817843",
+          "name": "Child Lake 164A"
+        },
+        {
+          "id": "4817845",
+          "name": "Hay Lake 209"
+        },
+        {
+          "id": "4817848",
+          "name": "Bushe River 207"
+        },
+        {
+          "id": "4817849",
+          "name": "Upper Hay River 212"
+        },
+        {
+          "id": "4817850",
+          "name": "Woodland Cree 227"
+        },
+        {
+          "id": "4817853",
+          "name": "Little Buffalo"
+        },
+        {
+          "id": "4817854",
+          "name": "Carcajou 187"
+        },
+        {
+          "id": "4817855",
+          "name": "Desmarais"
+        },
+        {
+          "id": "4817856",
+          "name": "Woodland Cree 226"
+        },
+        {
+          "id": "4817857",
+          "name": "Woodland Cree 228"
+        },
+        {
+          "id": "4817860",
+          "name": "Loon Lake 235"
+        },
+        {
+          "id": "4817865",
+          "name": "Kapawe'no First Nation 229"
+        },
+        {
+          "id": "4819044",
+          "name": "Donnelly"
+        },
+        {
+          "id": "4819046",
+          "name": "Falher"
+        },
+        {
+          "id": "4819048",
+          "name": "Girouxville"
+        }
+      ]
+    },
+    {
+      "check": "partly_covered_source_units",
+      "status": "warn",
+      "detail": "105 source units have less than 99% of their area covered; their weights are rescaled to the covered part",
+      "units": [
+        {
+          "id": "4815037",
+          "name": "Improvement District No. 12 Jasper Park",
+          "coverage": 0.0007
+        },
+        {
+          "id": "4817095",
+          "name": "Mackenzie County",
+          "coverage": 0.0007
+        },
+        {
+          "id": "4815032",
+          "name": "Improvement District No. 9 Banff",
+          "coverage": 0.0011
+        },
+        {
+          "id": "4812038",
+          "name": "Improvement District No. 349",
+          "coverage": 0.0016
+        },
+        {
+          "id": "4812806",
+          "name": "Saddle Lake 125",
+          "coverage": 0.0022
+        },
+        {
+          "id": "4805802",
+          "name": "Siksika 146",
+          "coverage": 0.0027
+        },
+        {
+          "id": "4811804",
+          "name": "Enoch Cree Nation",
+          "coverage": 0.0029
+        },
+        {
+          "id": "4806804",
+          "name": "Tsuu T'ina Nation 145",
+          "coverage": 0.003
+        },
+        {
+          "id": "4812808",
+          "name": "White Fish Lake 128",
+          "coverage": 0.0045
+        },
+        {
+          "id": "4817833",
+          "name": "Sawridge 150H",
+          "coverage": 0.0047
+        },
+        {
+          "id": "4819826",
+          "name": "Duncan's 151A",
+          "coverage": 0.0056
+        },
+        {
+          "id": "4808811",
+          "name": "Samson 137",
+          "coverage": 0.0061
+        },
+        {
+          "id": "4812810",
+          "name": "Cold Lake 149",
+          "coverage": 0.0064
+        },
+        {
+          "id": "4815802",
+          "name": "Stoney 142, 143, 144",
+          "coverage": 0.0067
+        },
+        {
+          "id": "4804004",
+          "name": "Special Area No. 2",
+          "coverage": 0.0068
+        },
+        {
+          "id": "4812815",
+          "name": "Cold Lake 149B",
+          "coverage": 0.007
+        },
+        {
+          "id": "4818816",
+          "name": "Sturgeon Lake 154",
+          "coverage": 0.0074
+        },
+        {
+          "id": "4803801",
+          "name": "Piikani 147",
+          "coverage": 0.0091
+        },
+        {
+          "id": "4810001",
+          "name": "Camrose County",
+          "coverage": 0.0113
+        },
+        {
+          "id": "4816037",
+          "name": "Wood Buffalo",
+          "coverage": 0.012
+        },
+        {
+          "id": "4811802",
+          "name": "Pigeon Lake 138A",
+          "coverage": 0.0131
+        },
+        {
+          "id": "4819815",
+          "name": "Horse Lakes 152B",
+          "coverage": 0.0162
+        },
+        {
+          "id": "4819041",
+          "name": "Smoky River No. 130",
+          "coverage": 0.0211
+        },
+        {
+          "id": "4812037",
+          "name": "Lac la Biche County",
+          "coverage": 0.0214
+        },
+        {
+          "id": "4812811",
+          "name": "Kehewin 123",
+          "coverage": 0.0215
+        },
+        {
+          "id": "4819008",
+          "name": "Hythe",
+          "coverage": 0.0239
+        },
+        {
+          "id": "4810016",
+          "name": "Beaver County",
+          "coverage": 0.0257
+        },
+        {
+          "id": "4804012",
+          "name": "Special Area No. 3",
+          "coverage": 0.0258
+        },
+        {
+          "id": "4817062",
+          "name": "Clear Hills",
+          "coverage": 0.0296
+        },
+        {
+          "id": "4801003",
+          "name": "Cypress County",
+          "coverage": 0.0324
+        },
+        {
+          "id": "4819049",
+          "name": "Birch Hills County",
+          "coverage": 0.0385
+        },
+        {
+          "id": "4814003",
+          "name": "Yellowhead County",
+          "coverage": 0.0453
+        },
+        {
+          "id": "4810036",
+          "name": "Vermilion River County",
+          "coverage": 0.0542
+        },
+        {
+          "id": "4805041",
+          "name": "Kneehill County",
+          "coverage": 0.0626
+        },
+        {
+          "id": "4807027",
+          "name": "White Sands",
+          "coverage": 0.063
+        },
+        {
+          "id": "4817027",
+          "name": "Big Lakes County",
+          "coverage": 0.068
+        },
+        {
+          "id": "4817026",
+          "name": "Northern Sunrise County",
+          "coverage": 0.0704
+        },
+        {
+          "id": "4812813",
+          "name": "Cold Lake 149A",
+          "coverage": 0.0713
+        },
+        {
+          "id": "4805001",
+          "name": "Vulcan County",
+          "coverage": 0.0719
+        },
+        {
+          "id": "4813018",
+          "name": "Barrhead County No. 11",
+          "coverage": 0.0744
+        },
+        {
+          "id": "4817033",
+          "name": "Lesser Slave River No. 124",
+          "coverage": 0.0784
+        },
+        {
+          "id": "4809002",
+          "name": "Clearwater County",
+          "coverage": 0.0878
+        },
+        {
+          "id": "4801008",
+          "name": "Forty Mile County No. 8",
+          "coverage": 0.0919
+        },
+        {
+          "id": "4810058",
+          "name": "Lamont County",
+          "coverage": 0.1093
+        },
+        {
+          "id": "4813029",
+          "name": "Woodlands County",
+          "coverage": 0.117
+        },
+        {
+          "id": "4807031",
+          "name": "Flagstaff County",
+          "coverage": 0.1225
+        },
+        {
+          "id": "4817076",
+          "name": "Northern Lights County",
+          "coverage": 0.1252
+        },
+        {
+          "id": "4807019",
+          "name": "Stettler County No. 6",
+          "coverage": 0.1285
+        },
+        {
+          "id": "4811001",
+          "name": "Wetaskiwin County No. 10",
+          "coverage": 0.1325
+        },
+        {
+          "id": "4806036",
+          "name": "Sundre",
+          "coverage": 0.1365
+        },
+        {
+          "id": "4818015",
+          "name": "Greenview No. 16",
+          "coverage": 0.1382
+        },
+        {
+          "id": "4818818",
+          "name": "Sturgeon Lake 154A",
+          "coverage": 0.1401
+        },
+        {
+          "id": "4811012",
+          "name": "Leduc County",
+          "coverage": 0.1463
+        },
+        {
+          "id": "4802001",
+          "name": "Warner County No. 5",
+          "coverage": 0.1575
+        },
+        {
+          "id": "4810048",
+          "name": "Two Hills County No. 21",
+          "coverage": 0.1596
+        },
+        {
+          "id": "4807011",
+          "name": "Paintearth County No. 18",
+          "coverage": 0.1844
+        },
+        {
+          "id": "4815015",
+          "name": "Bighorn No. 8",
+          "coverage": 0.1851
+        },
+        {
+          "id": "4815815",
+          "name": "Stoney 142B",
+          "coverage": 0.1979
+        },
+        {
+          "id": "4811059",
+          "name": "Sturgeon County",
+          "coverage": 0.2121
+        },
+        {
+          "id": "4808038",
+          "name": "Ponoka County",
+          "coverage": 0.2135
+        },
+        {
+          "id": "4805031",
+          "name": "Starland County",
+          "coverage": 0.2278
+        },
+        {
+          "id": "4810026",
+          "name": "Minburn County No. 27",
+          "coverage": 0.2312
+        },
+        {
+          "id": "4807001",
+          "name": "Provost No. 52",
+          "coverage": 0.25
+        },
+        {
+          "id": "4813028",
+          "name": "Westlock County",
+          "coverage": 0.2518
+        },
+        {
+          "id": "4802021",
+          "name": "Taber",
+          "coverage": 0.285
+        },
+        {
+          "id": "4819059",
+          "name": "Saddle Hills County",
+          "coverage": 0.2893
+        },
+        {
+          "id": "4806028",
+          "name": "Mountain View County",
+          "coverage": 0.2925
+        },
+        {
+          "id": "4807049",
+          "name": "Wainwright No. 61",
+          "coverage": 0.3082
+        },
+        {
+          "id": "4808022",
+          "name": "Lacombe County",
+          "coverage": 0.3163
+        },
+        {
+          "id": "4815013",
+          "name": "Kananaskis",
+          "coverage": 0.318
+        },
+        {
+          "id": "4802011",
+          "name": "Lethbridge County",
+          "coverage": 0.3431
+        },
+        {
+          "id": "4811034",
+          "name": "Parkland County",
+          "coverage": 0.3767
+        },
+        {
+          "id": "4811032",
+          "name": "Brazeau County",
+          "coverage": 0.3964
+        },
+        {
+          "id": "4803011",
+          "name": "Pincher Creek No. 9",
+          "coverage": 0.3969
+        },
+        {
+          "id": "4805012",
+          "name": "Wheatland County",
+          "coverage": 0.4227
+        },
+        {
+          "id": "4802031",
+          "name": "Newell County",
+          "coverage": 0.4488
+        },
+        {
+          "id": "4813036",
+          "name": "Thorhild County",
+          "coverage": 0.4817
+        },
+        {
+          "id": "4808001",
+          "name": "Red Deer County",
+          "coverage": 0.5375
+        },
+        {
+          "id": "4806014",
+          "name": "Rocky View County",
+          "coverage": 0.5594
+        },
+        {
+          "id": "4808023",
+          "name": "Birchcliff",
+          "coverage": 0.599
+        },
+        {
+          "id": "4811807",
+          "name": "Wabamun 133B",
+          "coverage": 0.602
+        },
+        {
+          "id": "4819006",
+          "name": "Grande Prairie County No. 1",
+          "coverage": 0.6133
+        },
+        {
+          "id": "4819071",
+          "name": "Peace No. 135",
+          "coverage": 0.6242
+        },
+        {
+          "id": "4806001",
+          "name": "Foothills County",
+          "coverage": 0.6511
+        },
+        {
+          "id": "4811041",
+          "name": "Point Alison",
+          "coverage": 0.6534
+        },
+        {
+          "id": "4815027",
+          "name": "Ghost Lake",
+          "coverage": 0.6536
+        },
+        {
+          "id": "4808027",
+          "name": "Sunbreaker Cove",
+          "coverage": 0.6752
+        },
+        {
+          "id": "4812022",
+          "name": "Smoky Lake County",
+          "coverage": 0.6985
+        },
+        {
+          "id": "4811044",
+          "name": "Kapasiwin",
+          "coverage": 0.7372
+        },
+        {
+          "id": "4811052",
+          "name": "Strathcona County",
+          "coverage": 0.7513
+        },
+        {
+          "id": "4819054",
+          "name": "Spirit River No. 133",
+          "coverage": 0.7697
+        },
+        {
+          "id": "4813830",
+          "name": "Alexis Whitecourt 232",
+          "coverage": 0.7711
+        },
+        {
+          "id": "4811018",
+          "name": "Devon",
+          "coverage": 0.8177
+        },
+        {
+          "id": "4819066",
+          "name": "Fairview No. 136",
+          "coverage": 0.823
+        },
+        {
+          "id": "4812004",
+          "name": "Bonnyville No. 87",
+          "coverage": 0.8816
+        },
+        {
+          "id": "4811016",
+          "name": "Leduc",
+          "coverage": 0.8876
+        },
+        {
+          "id": "4811049",
+          "name": "Spruce Grove",
+          "coverage": 0.9254
+        },
+        {
+          "id": "4811056",
+          "name": "Fort Saskatchewan",
+          "coverage": 0.9415
+        },
+        {
+          "id": "4807028",
+          "name": "Rochon Sands",
+          "coverage": 0.9566
+        },
+        {
+          "id": "4811002",
+          "name": "Wetaskiwin",
+          "coverage": 0.9617
+        },
+        {
+          "id": "4814024",
+          "name": "Edson",
+          "coverage": 0.9795
+        },
+        {
+          "id": "4811042",
+          "name": "Lakeview",
+          "coverage": 0.9795
+        },
+        {
+          "id": "4819042",
+          "name": "McLennan",
+          "coverage": 0.9833
+        },
+        {
+          "id": "4810028",
+          "name": "Vegreville",
+          "coverage": 0.9854
+        },
+        {
+          "id": "4806032",
+          "name": "Didsbury",
+          "coverage": 0.9888
+        }
+      ]
+    },
+    {
+      "check": "unmatched_target_units",
+      "status": "pass",
+      "detail": "0 of 17 target units overlap no source unit",
+      "units": []
+    },
+    {
+      "check": "partly_covered_target_units",
+      "status": "pass",
+      "detail": "0 target units have less than 99% of their area covered; their weights are rescaled to the covered part",
+      "units": []
+    },
+    {
+      "check": "slivers",
+      "status": "warn",
+      "detail": "40 sliver pieces dropped (16.643 km2, 186 people), each under 0.1% of both units",
+      "pieces": 40,
+      "area_km2": 16.643,
+      "population": 185.8
+    },
+    {
+      "check": "area_fallback",
+      "status": "warn",
+      "detail": "6 source units have no population and use area weights; 1 of them are split across targets",
+      "units": [
+        "4815802"
+      ]
+    },
+    {
+      "check": "layer_csd",
+      "status": "pass",
+      "detail": "csd: 423 units, 3 invalid geometries repaired, 0 duplicate-ID rows merged, 0.000 km2 of self-overlap",
+      "features_in": 423,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 3,
+      "invalid_reasons": {
+        "Ring Self-intersection": 3
+      },
+      "area_change_from_fixes_m2": 7.62939453125e-06,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 423,
+      "multipart_features": 24,
+      "total_area_km2": 662714.612,
+      "self_overlap_m2": 0.0,
+      "id_field": "CSDUID",
+      "path": "csd.geojson"
+    },
+    {
+      "check": "layer_school_separate",
+      "status": "pass",
+      "detail": "school_separate: 17 units, 1 invalid geometries repaired, 0 duplicate-ID rows merged, 0.000 km2 of self-overlap",
+      "features_in": 17,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 1,
+      "invalid_reasons": {
+        "Ring Self-intersection": 1
+      },
+      "area_change_from_fixes_m2": 1.9073486328125e-06,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 17,
+      "multipart_features": 14,
+      "total_area_km2": 70961.741,
+      "self_overlap_m2": 0.0,
+      "id_field": "Code",
+      "path": "school_separate.geojson"
+    }
+  ]
+}

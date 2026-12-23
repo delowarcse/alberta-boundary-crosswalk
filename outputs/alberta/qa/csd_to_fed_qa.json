@@ -1,0 +1,123 @@
+{
+  "summary": {
+    "source": "csd",
+    "target": "fed",
+    "rows": 461,
+    "source_units": 423,
+    "target_units": 34,
+    "source_units_nested": 406,
+    "source_units_split": 17,
+    "population_total": 4262634.3,
+    "status": "pass"
+  },
+  "checks": [
+    {
+      "check": "area_weight_sum",
+      "status": "pass",
+      "detail": "Area weights add to 1 for every source unit: largest gap 2.22e-16",
+      "units": 423,
+      "failing": {}
+    },
+    {
+      "check": "population_weight_sum",
+      "status": "pass",
+      "detail": "Population weights add to 1 for every source unit: largest gap 1.11e-16",
+      "units": 423,
+      "failing": {}
+    },
+    {
+      "check": "target_area_share_sum",
+      "status": "pass",
+      "detail": "Area shares add to 1 for every target unit: largest gap 2.22e-16",
+      "units": 34,
+      "failing": {}
+    },
+    {
+      "check": "target_population_share_sum",
+      "status": "pass",
+      "detail": "Population shares add to 1 for every target unit: largest gap 1.11e-16",
+      "units": 34,
+      "failing": {}
+    },
+    {
+      "check": "unmatched_source_units",
+      "status": "pass",
+      "detail": "0 of 423 source units overlap no target unit",
+      "units": []
+    },
+    {
+      "check": "partly_covered_source_units",
+      "status": "pass",
+      "detail": "0 source units have less than 99% of their area covered; their weights are rescaled to the covered part",
+      "units": []
+    },
+    {
+      "check": "unmatched_target_units",
+      "status": "pass",
+      "detail": "0 of 34 target units overlap no source unit",
+      "units": []
+    },
+    {
+      "check": "partly_covered_target_units",
+      "status": "pass",
+      "detail": "0 target units have less than 99% of their area covered; their weights are rescaled to the covered part",
+      "units": []
+    },
+    {
+      "check": "slivers",
+      "status": "pass",
+      "detail": "100 sliver pieces dropped (0.342 km2, 1 people), each under 0.1% of both units",
+      "pieces": 100,
+      "area_km2": 0.342,
+      "population": 0.7
+    },
+    {
+      "check": "area_fallback",
+      "status": "pass",
+      "detail": "17 source units have no population and use area weights; 0 of them are split across targets",
+      "units": []
+    },
+    {
+      "check": "layer_csd",
+      "status": "pass",
+      "detail": "csd: 423 units, 3 invalid geometries repaired, 0 duplicate-ID rows merged, 0.000 km2 of self-overlap",
+      "features_in": 423,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 3,
+      "invalid_reasons": {
+        "Ring Self-intersection": 3
+      },
+      "area_change_from_fixes_m2": 7.62939453125e-06,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 423,
+      "multipart_features": 24,
+      "total_area_km2": 662714.612,
+      "self_overlap_m2": 0.0,
+      "id_field": "CSDUID",
+      "path": "csd.geojson"
+    },
+    {
+      "check": "layer_fed",
+      "status": "pass",
+      "detail": "fed: 34 units, 0 invalid geometries repaired, 0 duplicate-ID rows merged, 0.000 km2 of self-overlap",
+      "features_in": 34,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 0,
+      "invalid_reasons": {},
+      "duplicate_id_rows_merged": 0,
+      "features_out": 34,
+      "multipart_features": 0,
+      "total_area_km2": 662714.612,
+      "self_overlap_m2": 0.0,
+      "id_field": "FEDUID",
+      "path": "fed.geojson"
+    }
+  ]
+}

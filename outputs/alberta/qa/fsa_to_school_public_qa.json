@@ -1,0 +1,158 @@
+{
+  "summary": {
+    "source": "fsa",
+    "target": "school_public",
+    "rows": 289,
+    "source_units": 154,
+    "target_units": 42,
+    "source_units_nested": 106,
+    "source_units_split": 48,
+    "population_total": 4254908.4,
+    "status": "warn"
+  },
+  "checks": [
+    {
+      "check": "area_weight_sum",
+      "status": "pass",
+      "detail": "Area weights add to 1 for every source unit: largest gap 2.22e-16",
+      "units": 154,
+      "failing": {}
+    },
+    {
+      "check": "population_weight_sum",
+      "status": "pass",
+      "detail": "Population weights add to 1 for every source unit: largest gap 2.22e-16",
+      "units": 154,
+      "failing": {}
+    },
+    {
+      "check": "target_area_share_sum",
+      "status": "pass",
+      "detail": "Area shares add to 1 for every target unit: largest gap 2.22e-16",
+      "units": 42,
+      "failing": {}
+    },
+    {
+      "check": "target_population_share_sum",
+      "status": "pass",
+      "detail": "Population shares add to 1 for every target unit: largest gap 2.22e-16",
+      "units": 42,
+      "failing": {}
+    },
+    {
+      "check": "unmatched_source_units",
+      "status": "pass",
+      "detail": "0 of 154 source units overlap no target unit",
+      "units": []
+    },
+    {
+      "check": "partly_covered_source_units",
+      "status": "warn",
+      "detail": "6 source units have less than 99% of their area covered; their weights are rescaled to the covered part",
+      "units": [
+        {
+          "id": "T0E",
+          "name": NaN,
+          "coverage": 0.5002
+        },
+        {
+          "id": "T0L",
+          "name": NaN,
+          "coverage": 0.6077
+        },
+        {
+          "id": "T7V",
+          "name": NaN,
+          "coverage": 0.7128
+        },
+        {
+          "id": "T1W",
+          "name": NaN,
+          "coverage": 0.8145
+        },
+        {
+          "id": "T0K",
+          "name": NaN,
+          "coverage": 0.9312
+        },
+        {
+          "id": "T7E",
+          "name": NaN,
+          "coverage": 0.9848
+        }
+      ]
+    },
+    {
+      "check": "unmatched_target_units",
+      "status": "pass",
+      "detail": "0 of 42 target units overlap no source unit",
+      "units": []
+    },
+    {
+      "check": "partly_covered_target_units",
+      "status": "pass",
+      "detail": "0 target units have less than 99% of their area covered; their weights are rescaled to the covered part",
+      "units": []
+    },
+    {
+      "check": "slivers",
+      "status": "warn",
+      "detail": "88 sliver pieces dropped (56.007 km2, 260 people), each under 0.1% of both units",
+      "pieces": 88,
+      "area_km2": 56.007,
+      "population": 260.5
+    },
+    {
+      "check": "area_fallback",
+      "status": "pass",
+      "detail": "0 source units have no population and use area weights; 0 of them are split across targets",
+      "units": []
+    },
+    {
+      "check": "layer_fsa",
+      "status": "pass",
+      "detail": "fsa: 154 units, 1 invalid geometries repaired, 0 duplicate-ID rows merged, 0.000 km2 of self-overlap",
+      "features_in": 154,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 1,
+      "invalid_reasons": {
+        "Ring Self-intersection": 1
+      },
+      "area_change_from_fixes_m2": 2.384185791015625e-07,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 154,
+      "multipart_features": 26,
+      "total_area_km2": 662714.612,
+      "self_overlap_m2": 0.0,
+      "id_field": "CFSAUID",
+      "path": "fsa.geojson"
+    },
+    {
+      "check": "layer_school_public",
+      "status": "pass",
+      "detail": "school_public: 42 units, 1 invalid geometries repaired, 0 duplicate-ID rows merged, 0.000 km2 of self-overlap",
+      "features_in": 42,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 1,
+      "invalid_reasons": {
+        "Ring Self-intersection": 1
+      },
+      "area_change_from_fixes_m2": 7.62939453125e-06,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 42,
+      "multipart_features": 9,
+      "total_area_km2": 630635.507,
+      "self_overlap_m2": 0.0,
+      "id_field": "Code",
+      "path": "school_public.geojson"
+    }
+  ]
+}

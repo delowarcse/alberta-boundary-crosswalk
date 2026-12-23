@@ -1,0 +1,238 @@
+{
+  "summary": {
+    "source": "csd",
+    "target": "school_public",
+    "rows": 535,
+    "source_units": 423,
+    "target_units": 42,
+    "source_units_nested": 370,
+    "source_units_split": 52,
+    "population_total": 4254671.0,
+    "status": "warn"
+  },
+  "checks": [
+    {
+      "check": "area_weight_sum",
+      "status": "pass",
+      "detail": "Area weights add to 1 for every source unit: largest gap 2.22e-16",
+      "units": 422,
+      "failing": {}
+    },
+    {
+      "check": "population_weight_sum",
+      "status": "pass",
+      "detail": "Population weights add to 1 for every source unit: largest gap 2.22e-16",
+      "units": 422,
+      "failing": {}
+    },
+    {
+      "check": "target_area_share_sum",
+      "status": "pass",
+      "detail": "Area shares add to 1 for every target unit: largest gap 2.22e-16",
+      "units": 42,
+      "failing": {}
+    },
+    {
+      "check": "target_population_share_sum",
+      "status": "pass",
+      "detail": "Population shares add to 1 for every target unit: largest gap 1.11e-16",
+      "units": 42,
+      "failing": {}
+    },
+    {
+      "check": "unmatched_source_units",
+      "status": "warn",
+      "detail": "1 of 423 source units overlap no target unit",
+      "units": [
+        {
+          "id": "4803803",
+          "name": "Blood 148A"
+        }
+      ]
+    },
+    {
+      "check": "partly_covered_source_units",
+      "status": "warn",
+      "detail": "20 source units have less than 99% of their area covered; their weights are rescaled to the covered part",
+      "units": [
+        {
+          "id": "4815037",
+          "name": "Improvement District No. 12 Jasper Park",
+          "coverage": 0.0016
+        },
+        {
+          "id": "4810068",
+          "name": "Improvement District No. 13 Elk Island",
+          "coverage": 0.005
+        },
+        {
+          "id": "4803802",
+          "name": "Blood 148",
+          "coverage": 0.0061
+        },
+        {
+          "id": "4815802",
+          "name": "Stoney 142, 143, 144",
+          "coverage": 0.0165
+        },
+        {
+          "id": "4803003",
+          "name": "Improvement District No. 4 Waterton",
+          "coverage": 0.0995
+        },
+        {
+          "id": "4815032",
+          "name": "Improvement District No. 9 Banff",
+          "coverage": 0.116
+        },
+        {
+          "id": "4814028",
+          "name": "Improvement District No. 25 Willmore Wilderness",
+          "coverage": 0.1525
+        },
+        {
+          "id": "4815815",
+          "name": "Stoney 142B",
+          "coverage": 0.1979
+        },
+        {
+          "id": "4815013",
+          "name": "Kananaskis",
+          "coverage": 0.3526
+        },
+        {
+          "id": "4815045",
+          "name": "Ranchland No. 66",
+          "coverage": 0.5832
+        },
+        {
+          "id": "4815027",
+          "name": "Ghost Lake",
+          "coverage": 0.6536
+        },
+        {
+          "id": "4803011",
+          "name": "Pincher Creek No. 9",
+          "coverage": 0.7212
+        },
+        {
+          "id": "4815033",
+          "name": "Jasper",
+          "coverage": 0.8
+        },
+        {
+          "id": "4814003",
+          "name": "Yellowhead County",
+          "coverage": 0.8487
+        },
+        {
+          "id": "4815007",
+          "name": "Crowsnest Pass",
+          "coverage": 0.9005
+        },
+        {
+          "id": "4815015",
+          "name": "Bighorn No. 8",
+          "coverage": 0.9308
+        },
+        {
+          "id": "4816861",
+          "name": "Thabacha N\u00e1re 196A",
+          "coverage": 0.9554
+        },
+        {
+          "id": "4803001",
+          "name": "Cardston County",
+          "coverage": 0.9748
+        },
+        {
+          "id": "4817027",
+          "name": "Big Lakes County",
+          "coverage": 0.9778
+        },
+        {
+          "id": "4803004",
+          "name": "Cardston",
+          "coverage": 0.9868
+        }
+      ]
+    },
+    {
+      "check": "unmatched_target_units",
+      "status": "pass",
+      "detail": "0 of 42 target units overlap no source unit",
+      "units": []
+    },
+    {
+      "check": "partly_covered_target_units",
+      "status": "pass",
+      "detail": "0 target units have less than 99% of their area covered; their weights are rescaled to the covered part",
+      "units": []
+    },
+    {
+      "check": "slivers",
+      "status": "warn",
+      "detail": "162 sliver pieces dropped (149.797 km2, 498 people), each under 0.1% of both units",
+      "pieces": 162,
+      "area_km2": 149.797,
+      "population": 497.9
+    },
+    {
+      "check": "area_fallback",
+      "status": "warn",
+      "detail": "16 source units have no population and use area weights; 4 of them are split across targets",
+      "units": [
+        "4806804",
+        "4812806",
+        "4813830",
+        "4815802"
+      ]
+    },
+    {
+      "check": "layer_csd",
+      "status": "pass",
+      "detail": "csd: 423 units, 3 invalid geometries repaired, 0 duplicate-ID rows merged, 0.000 km2 of self-overlap",
+      "features_in": 423,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 3,
+      "invalid_reasons": {
+        "Ring Self-intersection": 3
+      },
+      "area_change_from_fixes_m2": 7.62939453125e-06,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 423,
+      "multipart_features": 24,
+      "total_area_km2": 662714.612,
+      "self_overlap_m2": 0.0,
+      "id_field": "CSDUID",
+      "path": "csd.geojson"
+    },
+    {
+      "check": "layer_school_public",
+      "status": "pass",
+      "detail": "school_public: 42 units, 1 invalid geometries repaired, 0 duplicate-ID rows merged, 0.000 km2 of self-overlap",
+      "features_in": 42,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 1,
+      "invalid_reasons": {
+        "Ring Self-intersection": 1
+      },
+      "area_change_from_fixes_m2": 7.62939453125e-06,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 42,
+      "multipart_features": 9,
+      "total_area_km2": 630635.507,
+      "self_overlap_m2": 0.0,
+      "id_field": "Code",
+      "path": "school_public.geojson"
+    }
+  ]
+}

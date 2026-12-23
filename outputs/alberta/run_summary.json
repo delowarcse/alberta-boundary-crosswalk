@@ -1,0 +1,597 @@
+{
+  "version": "0.1.0",
+  "crs": "EPSG:3400",
+  "pairs": [
+    {
+      "csv": "crosswalks/csd_to_fsa.csv",
+      "source": "csd",
+      "target": "fsa",
+      "rows": 598,
+      "source_units": 423,
+      "target_units": 154,
+      "source_units_nested": 378,
+      "source_units_split": 45,
+      "population_total": 4262348.0,
+      "status": "warn",
+      "seconds": 56.9
+    },
+    {
+      "csv": "crosswalks/fsa_to_csd.csv",
+      "source": "fsa",
+      "target": "csd",
+      "rows": 598,
+      "source_units": 154,
+      "target_units": 423,
+      "source_units_nested": 96,
+      "source_units_split": 58,
+      "population_total": 4262348.0,
+      "status": "warn",
+      "seconds": 30.1
+    },
+    {
+      "csv": "crosswalks/cd_to_fsa.csv",
+      "source": "cd",
+      "target": "fsa",
+      "rows": 191,
+      "source_units": 19,
+      "target_units": 154,
+      "source_units_nested": 1,
+      "source_units_split": 18,
+      "population_total": 4262553.0,
+      "status": "warn",
+      "seconds": 20.4
+    },
+    {
+      "csv": "crosswalks/fsa_to_cd.csv",
+      "source": "fsa",
+      "target": "cd",
+      "rows": 191,
+      "source_units": 154,
+      "target_units": 19,
+      "source_units_nested": 143,
+      "source_units_split": 11,
+      "population_total": 4262553.0,
+      "status": "warn",
+      "seconds": 21.5
+    },
+    {
+      "csv": "crosswalks/da_to_fsa.csv",
+      "source": "da",
+      "target": "fsa",
+      "rows": 6203,
+      "source_units": 6203,
+      "target_units": 154,
+      "source_units_nested": 6203,
+      "source_units_split": 0,
+      "population_total": 4262635.0,
+      "status": "pass",
+      "seconds": 34.1
+    },
+    {
+      "csv": "crosswalks/csd_to_school_public.csv",
+      "source": "csd",
+      "target": "school_public",
+      "rows": 535,
+      "source_units": 423,
+      "target_units": 42,
+      "source_units_nested": 370,
+      "source_units_split": 52,
+      "population_total": 4254671.0,
+      "status": "warn",
+      "seconds": 15.7
+    },
+    {
+      "csv": "crosswalks/csd_to_school_separate.csv",
+      "source": "csd",
+      "target": "school_separate",
+      "rows": 232,
+      "source_units": 423,
+      "target_units": 17,
+      "source_units_nested": 200,
+      "source_units_split": 13,
+      "population_total": 3775674.8,
+      "status": "warn",
+      "seconds": 4.0
+    },
+    {
+      "csv": "crosswalks/fsa_to_school_public.csv",
+      "source": "fsa",
+      "target": "school_public",
+      "rows": 289,
+      "source_units": 154,
+      "target_units": 42,
+      "source_units_nested": 106,
+      "source_units_split": 48,
+      "population_total": 4254908.4,
+      "status": "warn",
+      "seconds": 13.5
+    },
+    {
+      "csv": "crosswalks/da_to_school_public.csv",
+      "source": "da",
+      "target": "school_public",
+      "rows": 6679,
+      "source_units": 6203,
+      "target_units": 42,
+      "source_units_nested": 5999,
+      "source_units_split": 200,
+      "population_total": 4255074.3,
+      "status": "warn",
+      "seconds": 20.5
+    },
+    {
+      "csv": "crosswalks/csd_to_fed.csv",
+      "source": "csd",
+      "target": "fed",
+      "rows": 461,
+      "source_units": 423,
+      "target_units": 34,
+      "source_units_nested": 406,
+      "source_units_split": 17,
+      "population_total": 4262634.3,
+      "status": "pass",
+      "seconds": 14.5
+    }
+  ],
+  "evaluation": [
+    {
+      "source": "csd",
+      "target": "fsa",
+      "targets_scored": 154,
+      "targets_left_out_for_coverage": 0,
+      "variables": {
+        "population": {
+          "area": {
+            "units": 154,
+            "truth_total": 4262635.0,
+            "mean_absolute_error": 12101.161338809676,
+            "weighted_absolute_percent_error": 43.71894019020371,
+            "median_absolute_percent_error": 28.67590572088341,
+            "units_within_5_percent": 14.935064935064934,
+            "units_within_10_percent": 26.623376623376622,
+            "largest_absolute_error": 94830.69049025935,
+            "targets_with_missing_sources": 9
+          },
+          "population": {
+            "units": 154,
+            "truth_total": 4262635.0,
+            "mean_absolute_error": 543.2337662411849,
+            "weighted_absolute_percent_error": 1.9625888681799515,
+            "median_absolute_percent_error": 1.7089497557493691,
+            "units_within_5_percent": 78.57142857142857,
+            "units_within_10_percent": 91.55844155844156,
+            "largest_absolute_error": 3704.0000000539294,
+            "targets_with_missing_sources": 9
+          }
+        },
+        "dwellings": {
+          "area": {
+            "units": 154,
+            "truth_total": 1772670.0,
+            "mean_absolute_error": 5140.107230829331,
+            "weighted_absolute_percent_error": 44.65447678065951,
+            "median_absolute_percent_error": 28.701092890659286,
+            "units_within_5_percent": 13.636363636363635,
+            "units_within_10_percent": 25.97402597402597,
+            "largest_absolute_error": 43572.322153430905,
+            "targets_with_missing_sources": 9
+          },
+          "population": {
+            "units": 154,
+            "truth_total": 1772670.0,
+            "mean_absolute_error": 1274.2796423365767,
+            "weighted_absolute_percent_error": 11.07025362418458,
+            "median_absolute_percent_error": 7.522101191283418,
+            "units_within_5_percent": 35.714285714285715,
+            "units_within_10_percent": 57.7922077922078,
+            "largest_absolute_error": 8211.634964889367,
+            "targets_with_missing_sources": 9
+          }
+        }
+      },
+      "method_difference": {
+        "source_units": 423,
+        "split_source_units": 48,
+        "mean_share_moved_split_units": 0.18958426340382153,
+        "max_share_moved": 0.8236105611476834,
+        "units_where_main_target_changes": 19,
+        "pieces_weight_diff_over_0_1": 60,
+        "median_weight_diff": 0.0
+      }
+    },
+    {
+      "source": "fsa",
+      "target": "csd",
+      "targets_scored": 423,
+      "targets_left_out_for_coverage": 0,
+      "variables": {
+        "population": {
+          "area": {
+            "units": 415,
+            "truth_total": 4262635.0,
+            "mean_absolute_error": 4705.870170119626,
+            "weighted_absolute_percent_error": 45.81523214161299,
+            "median_absolute_percent_error": 98.8180335040949,
+            "units_within_5_percent": 1.4457831325301205,
+            "units_within_10_percent": 2.1686746987951806,
+            "largest_absolute_error": 172062.80752393004,
+            "targets_with_missing_sources": 0
+          },
+          "population": {
+            "units": 415,
+            "truth_total": 4262635.0,
+            "mean_absolute_error": 94.33390334376853,
+            "weighted_absolute_percent_error": 0.9184124347419832,
+            "median_absolute_percent_error": 2.81848609693395,
+            "units_within_5_percent": 80.0,
+            "units_within_10_percent": 96.62650602409639,
+            "largest_absolute_error": 1790.181498969243,
+            "targets_with_missing_sources": 0
+          }
+        },
+        "dwellings": {
+          "area": {
+            "units": 415,
+            "truth_total": 1772670.0,
+            "mean_absolute_error": 1992.5154284561381,
+            "weighted_absolute_percent_error": 46.64680413214514,
+            "median_absolute_percent_error": 99.09697650944015,
+            "units_within_5_percent": 1.2048192771084338,
+            "units_within_10_percent": 1.9277108433734942,
+            "largest_absolute_error": 66043.86970453999,
+            "targets_with_missing_sources": 0
+          },
+          "population": {
+            "units": 415,
+            "truth_total": 1772670.0,
+            "mean_absolute_error": 121.84270897677592,
+            "weighted_absolute_percent_error": 2.8524612153058384,
+            "median_absolute_percent_error": 14.580889998782695,
+            "units_within_5_percent": 22.650602409638555,
+            "units_within_10_percent": 35.903614457831324,
+            "largest_absolute_error": 1249.5845708087718,
+            "targets_with_missing_sources": 0
+          }
+        }
+      },
+      "method_difference": {
+        "source_units": 154,
+        "split_source_units": 66,
+        "mean_share_moved_split_units": 0.625505833699836,
+        "max_share_moved": 0.9655818983871052,
+        "units_where_main_target_changes": 53,
+        "pieces_weight_diff_over_0_1": 133,
+        "median_weight_diff": 0.011256973858488221
+      }
+    },
+    {
+      "source": "cd",
+      "target": "fsa",
+      "targets_scored": 154,
+      "targets_left_out_for_coverage": 0,
+      "variables": {
+        "population": {
+          "area": {
+            "units": 154,
+            "truth_total": 4262635.0,
+            "mean_absolute_error": 37830.094314662194,
+            "weighted_absolute_percent_error": 136.67214116287175,
+            "median_absolute_percent_error": 94.95882224211958,
+            "units_within_5_percent": 0.0,
+            "units_within_10_percent": 0.6493506493506493,
+            "largest_absolute_error": 483794.22591670987,
+            "targets_with_missing_sources": 0
+          },
+          "population": {
+            "units": 154,
+            "truth_total": 4262635.0,
+            "mean_absolute_error": 540.2323169174128,
+            "weighted_absolute_percent_error": 1.951745265669746,
+            "median_absolute_percent_error": 1.6571265275195786,
+            "units_within_5_percent": 79.22077922077922,
+            "units_within_10_percent": 91.55844155844156,
+            "largest_absolute_error": 3704.0000000509535,
+            "targets_with_missing_sources": 0
+          }
+        },
+        "dwellings": {
+          "area": {
+            "units": 154,
+            "truth_total": 1772670.0,
+            "mean_absolute_error": 15689.921896643385,
+            "weighted_absolute_percent_error": 136.3055713744285,
+            "median_absolute_percent_error": 95.17112329182736,
+            "units_within_5_percent": 0.0,
+            "units_within_10_percent": 1.948051948051948,
+            "largest_absolute_error": 194409.4185770033,
+            "targets_with_missing_sources": 0
+          },
+          "population": {
+            "units": 154,
+            "truth_total": 1772670.0,
+            "mean_absolute_error": 1426.1671989533688,
+            "weighted_absolute_percent_error": 12.389770720936147,
+            "median_absolute_percent_error": 9.380730584845193,
+            "units_within_5_percent": 22.727272727272727,
+            "units_within_10_percent": 53.896103896103895,
+            "largest_absolute_error": 7821.237144283314,
+            "targets_with_missing_sources": 0
+          }
+        }
+      },
+      "method_difference": {
+        "source_units": 19,
+        "split_source_units": 19,
+        "mean_share_moved_split_units": 0.4223218039956343,
+        "max_share_moved": 0.785083152373886,
+        "units_where_main_target_changes": 10,
+        "pieces_weight_diff_over_0_1": 53,
+        "median_weight_diff": 0.030466654476637607
+      }
+    },
+    {
+      "source": "fsa",
+      "target": "cd",
+      "targets_scored": 19,
+      "targets_left_out_for_coverage": 0,
+      "variables": {
+        "population": {
+          "area": {
+            "units": 19,
+            "truth_total": 4262635.0,
+            "mean_absolute_error": 17653.665905798036,
+            "weighted_absolute_percent_error": 7.86883353161044,
+            "median_absolute_percent_error": 16.242069838928842,
+            "units_within_5_percent": 15.789473684210526,
+            "units_within_10_percent": 26.31578947368421,
+            "largest_absolute_error": 37377.32511848421,
+            "targets_with_missing_sources": 0
+          },
+          "population": {
+            "units": 19,
+            "truth_total": 4262635.0,
+            "mean_absolute_error": 719.7098178376259,
+            "weighted_absolute_percent_error": 0.3207989081616158,
+            "median_absolute_percent_error": 0.7174998456704775,
+            "units_within_5_percent": 100.0,
+            "units_within_10_percent": 100.0,
+            "largest_absolute_error": 2343.334468267858,
+            "targets_with_missing_sources": 0
+          }
+        },
+        "dwellings": {
+          "area": {
+            "units": 19,
+            "truth_total": 1772670.0,
+            "mean_absolute_error": 7888.412014340035,
+            "weighted_absolute_percent_error": 8.455032706169826,
+            "median_absolute_percent_error": 23.22525380948825,
+            "units_within_5_percent": 21.052631578947366,
+            "units_within_10_percent": 26.31578947368421,
+            "largest_absolute_error": 16347.26650836307,
+            "targets_with_missing_sources": 0
+          },
+          "population": {
+            "units": 19,
+            "truth_total": 1772670.0,
+            "mean_absolute_error": 690.3355873980028,
+            "weighted_absolute_percent_error": 0.7399220475645243,
+            "median_absolute_percent_error": 1.7409308762237679,
+            "units_within_5_percent": 78.94736842105263,
+            "units_within_10_percent": 94.73684210526315,
+            "largest_absolute_error": 2493.058219591374,
+            "targets_with_missing_sources": 0
+          }
+        }
+      },
+      "method_difference": {
+        "source_units": 154,
+        "split_source_units": 13,
+        "mean_share_moved_split_units": 0.2544099290126108,
+        "max_share_moved": 0.541902999601233,
+        "units_where_main_target_changes": 6,
+        "pieces_weight_diff_over_0_1": 27,
+        "median_weight_diff": 0.0
+      }
+    },
+    {
+      "source": "da",
+      "target": "fsa",
+      "targets_scored": 154,
+      "targets_left_out_for_coverage": 0,
+      "variables": {
+        "population": {
+          "area": {
+            "units": 154,
+            "truth_total": 4262635.0,
+            "mean_absolute_error": 539.5064935064935,
+            "weighted_absolute_percent_error": 1.949123018977698,
+            "median_absolute_percent_error": 1.5792468243513893,
+            "units_within_5_percent": 78.57142857142857,
+            "units_within_10_percent": 91.55844155844156,
+            "largest_absolute_error": 3704.0,
+            "targets_with_missing_sources": 9
+          },
+          "population": {
+            "units": 154,
+            "truth_total": 4262635.0,
+            "mean_absolute_error": 539.5064935064935,
+            "weighted_absolute_percent_error": 1.949123018977698,
+            "median_absolute_percent_error": 1.5792468243513893,
+            "units_within_5_percent": 78.57142857142857,
+            "units_within_10_percent": 91.55844155844156,
+            "largest_absolute_error": 3704.0,
+            "targets_with_missing_sources": 9
+          }
+        },
+        "dwellings": {
+          "area": {
+            "units": 154,
+            "truth_total": 1772670.0,
+            "mean_absolute_error": 226.80519480519482,
+            "weighted_absolute_percent_error": 1.9703610937173868,
+            "median_absolute_percent_error": 1.463870408786637,
+            "units_within_5_percent": 81.16883116883116,
+            "units_within_10_percent": 92.20779220779221,
+            "largest_absolute_error": 1098.0,
+            "targets_with_missing_sources": 9
+          },
+          "population": {
+            "units": 154,
+            "truth_total": 1772670.0,
+            "mean_absolute_error": 226.80519480519482,
+            "weighted_absolute_percent_error": 1.9703610937173868,
+            "median_absolute_percent_error": 1.463870408786637,
+            "units_within_5_percent": 81.16883116883116,
+            "units_within_10_percent": 92.20779220779221,
+            "largest_absolute_error": 1098.0,
+            "targets_with_missing_sources": 9
+          }
+        }
+      },
+      "method_difference": {
+        "source_units": 6203,
+        "split_source_units": 0,
+        "mean_share_moved_split_units": 0.0,
+        "max_share_moved": 0.0,
+        "units_where_main_target_changes": 0,
+        "pieces_weight_diff_over_0_1": 0,
+        "median_weight_diff": 0.0
+      }
+    }
+  ],
+  "layers": {
+    "csd": {
+      "features_in": 423,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 3,
+      "invalid_reasons": {
+        "Ring Self-intersection": 3
+      },
+      "area_change_from_fixes_m2": 7.62939453125e-06,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 423,
+      "multipart_features": 24,
+      "total_area_km2": 662714.612,
+      "self_overlap_m2": 0.0,
+      "id_field": "CSDUID",
+      "path": "csd.geojson"
+    },
+    "fsa": {
+      "features_in": 154,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 1,
+      "invalid_reasons": {
+        "Ring Self-intersection": 1
+      },
+      "area_change_from_fixes_m2": 2.384185791015625e-07,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 154,
+      "multipart_features": 26,
+      "total_area_km2": 662714.612,
+      "self_overlap_m2": 0.0,
+      "id_field": "CFSAUID",
+      "path": "fsa.geojson"
+    },
+    "da": {
+      "features_in": 6203,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 10,
+      "invalid_reasons": {
+        "Ring Self-intersection": 10
+      },
+      "area_change_from_fixes_m2": 3.814697265625e-06,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 6203,
+      "multipart_features": 0,
+      "total_area_km2": 662714.612,
+      "self_overlap_m2": 0.0,
+      "id_field": "DAUID",
+      "path": "da.geojson"
+    },
+    "cd": {
+      "features_in": 19,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 0,
+      "invalid_reasons": {},
+      "duplicate_id_rows_merged": 0,
+      "features_out": 19,
+      "multipart_features": 0,
+      "total_area_km2": 662714.612,
+      "self_overlap_m2": 0.0,
+      "id_field": "CDUID",
+      "path": "cd.geojson"
+    },
+    "school_public": {
+      "features_in": 42,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 1,
+      "invalid_reasons": {
+        "Ring Self-intersection": 1
+      },
+      "area_change_from_fixes_m2": 7.62939453125e-06,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 42,
+      "multipart_features": 9,
+      "total_area_km2": 630635.507,
+      "self_overlap_m2": 0.0,
+      "id_field": "Code",
+      "path": "school_public.geojson"
+    },
+    "school_separate": {
+      "features_in": 17,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 1,
+      "invalid_reasons": {
+        "Ring Self-intersection": 1
+      },
+      "area_change_from_fixes_m2": 1.9073486328125e-06,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 17,
+      "multipart_features": 14,
+      "total_area_km2": 70961.741,
+      "self_overlap_m2": 0.0,
+      "id_field": "Code",
+      "path": "school_separate.geojson"
+    },
+    "fed": {
+      "features_in": 34,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 0,
+      "invalid_reasons": {},
+      "duplicate_id_rows_merged": 0,
+      "features_out": 34,
+      "multipart_features": 0,
+      "total_area_km2": 662714.612,
+      "self_overlap_m2": 0.0,
+      "id_field": "FEDUID",
+      "path": "fed.geojson"
+    }
+  }
+}

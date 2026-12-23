@@ -1,0 +1,416 @@
+{
+  "summary": {
+    "source": "da",
+    "target": "school_public",
+    "rows": 6679,
+    "source_units": 6203,
+    "target_units": 42,
+    "source_units_nested": 5999,
+    "source_units_split": 200,
+    "population_total": 4255074.3,
+    "status": "warn"
+  },
+  "checks": [
+    {
+      "check": "area_weight_sum",
+      "status": "pass",
+      "detail": "Area weights add to 1 for every source unit: largest gap 2.22e-16",
+      "units": 6199,
+      "failing": {}
+    },
+    {
+      "check": "population_weight_sum",
+      "status": "pass",
+      "detail": "Population weights add to 1 for every source unit: largest gap 2.22e-16",
+      "units": 6199,
+      "failing": {}
+    },
+    {
+      "check": "target_area_share_sum",
+      "status": "pass",
+      "detail": "Area shares add to 1 for every target unit: largest gap 2.22e-16",
+      "units": 42,
+      "failing": {}
+    },
+    {
+      "check": "target_population_share_sum",
+      "status": "pass",
+      "detail": "Population shares add to 1 for every target unit: largest gap 1.11e-16",
+      "units": 42,
+      "failing": {}
+    },
+    {
+      "check": "unmatched_source_units",
+      "status": "warn",
+      "detail": "4 of 6203 source units overlap no target unit",
+      "units": [
+        {
+          "id": "48030117",
+          "name": NaN
+        },
+        {
+          "id": "48030118",
+          "name": NaN
+        },
+        {
+          "id": "48030123",
+          "name": NaN
+        },
+        {
+          "id": "48030171",
+          "name": NaN
+        }
+      ]
+    },
+    {
+      "check": "partly_covered_source_units",
+      "status": "warn",
+      "detail": "51 source units have less than 99% of their area covered; their weights are rescaled to the covered part",
+      "units": [
+        {
+          "id": "48150087",
+          "name": NaN,
+          "coverage": 0.0016
+        },
+        {
+          "id": "48030124",
+          "name": NaN,
+          "coverage": 0.0021
+        },
+        {
+          "id": "48100200",
+          "name": NaN,
+          "coverage": 0.005
+        },
+        {
+          "id": "48030116",
+          "name": NaN,
+          "coverage": 0.0065
+        },
+        {
+          "id": "48030141",
+          "name": NaN,
+          "coverage": 0.0068
+        },
+        {
+          "id": "48030122",
+          "name": NaN,
+          "coverage": 0.0078
+        },
+        {
+          "id": "48150119",
+          "name": NaN,
+          "coverage": 0.0078
+        },
+        {
+          "id": "48150120",
+          "name": NaN,
+          "coverage": 0.0086
+        },
+        {
+          "id": "48030119",
+          "name": NaN,
+          "coverage": 0.0095
+        },
+        {
+          "id": "48150117",
+          "name": NaN,
+          "coverage": 0.0173
+        },
+        {
+          "id": "48150116",
+          "name": NaN,
+          "coverage": 0.0242
+        },
+        {
+          "id": "48150126",
+          "name": NaN,
+          "coverage": 0.0246
+        },
+        {
+          "id": "48030144",
+          "name": NaN,
+          "coverage": 0.0354
+        },
+        {
+          "id": "48150124",
+          "name": NaN,
+          "coverage": 0.072
+        },
+        {
+          "id": "48030170",
+          "name": NaN,
+          "coverage": 0.0995
+        },
+        {
+          "id": "48030143",
+          "name": NaN,
+          "coverage": 0.1076
+        },
+        {
+          "id": "48150088",
+          "name": NaN,
+          "coverage": 0.1159
+        },
+        {
+          "id": "48030145",
+          "name": NaN,
+          "coverage": 0.1207
+        },
+        {
+          "id": "48140055",
+          "name": NaN,
+          "coverage": 0.1525
+        },
+        {
+          "id": "48150152",
+          "name": NaN,
+          "coverage": 0.1979
+        },
+        {
+          "id": "48030169",
+          "name": NaN,
+          "coverage": 0.2866
+        },
+        {
+          "id": "48150122",
+          "name": NaN,
+          "coverage": 0.345
+        },
+        {
+          "id": "48150115",
+          "name": NaN,
+          "coverage": 0.3526
+        },
+        {
+          "id": "48140056",
+          "name": NaN,
+          "coverage": 0.3819
+        },
+        {
+          "id": "48030146",
+          "name": NaN,
+          "coverage": 0.5029
+        },
+        {
+          "id": "48150137",
+          "name": NaN,
+          "coverage": 0.5832
+        },
+        {
+          "id": "48150125",
+          "name": NaN,
+          "coverage": 0.6536
+        },
+        {
+          "id": "48150147",
+          "name": NaN,
+          "coverage": 0.6818
+        },
+        {
+          "id": "48142190",
+          "name": NaN,
+          "coverage": 0.7106
+        },
+        {
+          "id": "48142193",
+          "name": NaN,
+          "coverage": 0.7288
+        },
+        {
+          "id": "48150086",
+          "name": NaN,
+          "coverage": 0.7869
+        },
+        {
+          "id": "48030168",
+          "name": NaN,
+          "coverage": 0.7958
+        },
+        {
+          "id": "48150079",
+          "name": NaN,
+          "coverage": 0.8156
+        },
+        {
+          "id": "48030131",
+          "name": NaN,
+          "coverage": 0.8782
+        },
+        {
+          "id": "48030149",
+          "name": NaN,
+          "coverage": 0.9077
+        },
+        {
+          "id": "48150139",
+          "name": NaN,
+          "coverage": 0.9114
+        },
+        {
+          "id": "48030125",
+          "name": NaN,
+          "coverage": 0.9125
+        },
+        {
+          "id": "48030130",
+          "name": NaN,
+          "coverage": 0.9163
+        },
+        {
+          "id": "48150149",
+          "name": NaN,
+          "coverage": 0.9198
+        },
+        {
+          "id": "48150153",
+          "name": NaN,
+          "coverage": 0.9289
+        },
+        {
+          "id": "48170341",
+          "name": NaN,
+          "coverage": 0.9401
+        },
+        {
+          "id": "48062502",
+          "name": NaN,
+          "coverage": 0.9448
+        },
+        {
+          "id": "48150118",
+          "name": NaN,
+          "coverage": 0.9461
+        },
+        {
+          "id": "48160085",
+          "name": NaN,
+          "coverage": 0.9554
+        },
+        {
+          "id": "48140075",
+          "name": NaN,
+          "coverage": 0.9679
+        },
+        {
+          "id": "48100354",
+          "name": NaN,
+          "coverage": 0.9726
+        },
+        {
+          "id": "48140097",
+          "name": NaN,
+          "coverage": 0.9815
+        },
+        {
+          "id": "48100352",
+          "name": NaN,
+          "coverage": 0.9834
+        },
+        {
+          "id": "48100377",
+          "name": NaN,
+          "coverage": 0.9851
+        },
+        {
+          "id": "48100328",
+          "name": NaN,
+          "coverage": 0.9872
+        },
+        {
+          "id": "48150127",
+          "name": NaN,
+          "coverage": 0.9877
+        }
+      ]
+    },
+    {
+      "check": "unmatched_target_units",
+      "status": "pass",
+      "detail": "0 of 42 target units overlap no source unit",
+      "units": []
+    },
+    {
+      "check": "partly_covered_target_units",
+      "status": "pass",
+      "detail": "0 target units have less than 99% of their area covered; their weights are rescaled to the covered part",
+      "units": []
+    },
+    {
+      "check": "slivers",
+      "status": "warn",
+      "detail": "343 sliver pieces dropped (57.055 km2, 95 people), each under 0.1% of both units",
+      "pieces": 343,
+      "area_km2": 57.055,
+      "population": 94.6
+    },
+    {
+      "check": "area_fallback",
+      "status": "warn",
+      "detail": "104 source units have no population and use area weights; 15 of them are split across targets",
+      "units": [
+        "48030143",
+        "48062395",
+        "48062444",
+        "48062445",
+        "48062446",
+        "48062477",
+        "48062479",
+        "48062793",
+        "48100309",
+        "48112754",
+        "48120241",
+        "48130337",
+        "48150119",
+        "48150120",
+        "48160264"
+      ]
+    },
+    {
+      "check": "layer_da",
+      "status": "pass",
+      "detail": "da: 6203 units, 10 invalid geometries repaired, 0 duplicate-ID rows merged, 0.000 km2 of self-overlap",
+      "features_in": 6203,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 10,
+      "invalid_reasons": {
+        "Ring Self-intersection": 10
+      },
+      "area_change_from_fixes_m2": 3.814697265625e-06,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 6203,
+      "multipart_features": 0,
+      "total_area_km2": 662714.612,
+      "self_overlap_m2": 0.0,
+      "id_field": "DAUID",
+      "path": "da.geojson"
+    },
+    {
+      "check": "layer_school_public",
+      "status": "pass",
+      "detail": "school_public: 42 units, 1 invalid geometries repaired, 0 duplicate-ID rows merged, 0.000 km2 of self-overlap",
+      "features_in": 42,
+      "crs_in": "EPSG:4326",
+      "empty_geometries_dropped": 0,
+      "missing_ids_dropped": 0,
+      "crs": "EPSG:3400",
+      "invalid_geometries_fixed": 1,
+      "invalid_reasons": {
+        "Ring Self-intersection": 1
+      },
+      "area_change_from_fixes_m2": 7.62939453125e-06,
+      "geometries_lost_in_fix": 0,
+      "duplicate_id_rows_merged": 0,
+      "features_out": 42,
+      "multipart_features": 9,
+      "total_area_km2": 630635.507,
+      "self_overlap_m2": 0.0,
+      "id_field": "Code",
+      "path": "school_public.geojson"
+    }
+  ]
+}

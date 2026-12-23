@@ -1,0 +1,28 @@
+# PostGIS for the SQL version of the crosswalk, and the map app beside it.
+#   docker compose up -d db
+#   crosswalk postgis --source csd --target fsa        # compares with GeoPandas
+# The defaults match crosswalk's built-in connection string; change both for
+# anything other than a local throwaway database.
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: crosswalk
+      POSTGRES_PASSWORD: crosswalk
+      POSTGRES_DB: crosswalk
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U crosswalk -d crosswalk"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      CROSSWALK_DSN: postgresql+psycopg://crosswalk:crosswalk@db:5432/crosswalk
+    depends_on:
+      db:
+        condition: service_healthy
